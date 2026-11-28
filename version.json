@@ -1,8 +1,8 @@
-{
-  "version": "3.2.0",
-  "date": "28/11/2026",
-  "notes": "- Nâng cấp nút Cập nhật phiên bản: tự động kiểm tra, tải về và cài đặt phiên bản mới\n- Giải mã trực tiếp MathType OLE2/MTEF v5 không cần cài MathType\n- Hỗ trợ chuyển đổi hàng loạt 2 chiều MathOffice <-> MathType <-> Word Equation <-> LaTeX",
-  "zipUrl": "https://github.com/YOUR_GITHUB_USER/MathOffice/releases/latest/download/MathOffice_Update.zip",
-  "dotmUrl": "",
-  "htmlUrl": ""
+﻿{
+    "version":  "3.2.3",
+    "date":  "29/11/2026",
+    "notes":  "Tu dong cap nhat",
+    "zipUrl":  "https://github.com/TRONGNGUYEN2022/MathOffice/releases/latest/download/MathOffice_Update.zip",
+    "dotmUrl":  "",
+    "htmlUrl":  ""
 }
