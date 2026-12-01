@@ -1,7 +1,7 @@
 {
-    "version":  "4.5.1",
-    "date":  "30/11/2026",
-    "notes":  "Tu dong cap nhat, them gia lap may tinh bo tui va ve do thi",
+    "version":  "4.5.2",
+    "date":  "01/12/2026",
+    "notes":  "- Sửa triệt để lỗi \u0027This method or property is not available because this command is not available inside math\u0027 khi chèn Bảng giá trị / Trọn bộ Đồ thị \u0026 BBT vào Word\n- Đưa tiêu đề \u0027Bảng giá trị hàm số y = ...\u0027 về cùng 1 dòng căn giữa chuẩn Word Equation (OMML) và tách hẳn đoạn trống trước khi tạo bảng\n- Sửa lỗi mất ký tự đứng sau con trỏ khi chèn ảnh PNG, Word Equation hoặc MathType OLE",
     "zipUrl":  "https://github.com/TRONGNGUYEN2022/MathOffice/releases/latest/download/MathOffice_Update.zip",
     "dotmUrl":  "",
     "htmlUrl":  ""
