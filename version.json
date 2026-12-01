@@ -1,7 +1,7 @@
 {
-    "version":  "4.6.1",
+    "version":  "4.6.2",
     "date":  "01/12/2026",
-    "notes":  "- Chuyển cơ chế Xuất bảng Word \u0026 Chèn trọn bộ sang đóng gói 1 khối WordOpenXML duy nhất (Tiêu đề Word Equation căn giữa tách rời khỏi bảng + đầy đủ toàn bộ giá trị \u0026 công thức toán trong mọi ô, triệt để lỗi bảng trống do VBA không đoản mạch toán tử And và lỗi tiêu đề rơi vào ô x)\n- Chống chồng chữ trên thanh công cụ đầu cửa sổ Máy tính Casio khi màn hình hẹp\n- Giao diện Casio fx-880BTG PLUS chuẩn 1:1 theo máy thật kèm nhãn v4.6.1 dễ nhận diện",
+    "notes":  "- Sửa triệt để lỗi đảo thứ tự khi Chèn trọn bộ vào Word: đo chính xác vùng vừa chèn sau lệnh InsertXML để luôn đưa con trỏ xuống dưới Bảng giá trị, đảm bảo đúng thứ tự Bảng giá trị -\u003e Bảng biến thiên -\u003e Đồ thị\n- Tách riêng từng đoạn căn giữa cho BBT và Đồ thị, tránh dính chữ cùng dòng khi chèn giữa văn bản",
     "zipUrl":  "https://github.com/TRONGNGUYEN2022/MathOffice/releases/latest/download/MathOffice_Update.zip",
     "dotmUrl":  "",
     "htmlUrl":  ""
