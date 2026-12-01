@@ -1,7 +1,7 @@
 {
-    "version":  "4.5.2",
+    "version":  "4.6.0",
     "date":  "01/12/2026",
-    "notes":  "- Sửa triệt để lỗi \u0027This method or property is not available because this command is not available inside math\u0027 khi chèn Bảng giá trị / Trọn bộ Đồ thị \u0026 BBT vào Word\n- Đưa tiêu đề \u0027Bảng giá trị hàm số y = ...\u0027 về cùng 1 dòng căn giữa chuẩn Word Equation (OMML) và tách hẳn đoạn trống trước khi tạo bảng\n- Sửa lỗi mất ký tự đứng sau con trỏ khi chèn ảnh PNG, Word Equation hoặc MathType OLE",
+    "notes":  "- Thiết kế lại giao diện Casio fx-880BTG PLUS chuẩn 1:1 theo máy thật (cụm ON/HOME/SETTINGS/BACK, phím chữ thập OK, thanh cuộn trang kép, hàng SHIFT vàng kim/VARIABLE/FUNCTION/CATALOG/TOOLS, 2 hàng khoa học 12 phím tròn \u0026 4 hàng số 20 phím tròn kèm nhãn OFF vàng, màn hình HOME 6 biểu tượng ①-⑥)\n- Hoàn thiện cơ chế chèn trọn bộ Bảng giá trị + BBT + Đồ thị (tạo bảng trước, giữ tham chiếu trực tiếp đoạn tiêu đề Word Equation, chống lỗi inside math và căn dòng gọn gàng)",
     "zipUrl":  "https://github.com/TRONGNGUYEN2022/MathOffice/releases/latest/download/MathOffice_Update.zip",
     "dotmUrl":  "",
     "htmlUrl":  ""
