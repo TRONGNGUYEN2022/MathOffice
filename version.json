@@ -1,6 +1,6 @@
 {
-    "version":  "4.9.4",
-    "date":  "12/12/2026",
+    "version":  "6.0.3",
+    "date":  "16/12/2026",
     "notes":  "- Thêm bộ chọn 5 mã trước khi chèn Word: 1. Equation (Mặc định), 2. MathType, 3. MathOffice, 4. MathvPT, 5. NKMathType (phím tắt Alt+Q)\n- Sửa triệt để lỗi không chèn được công thức trên trang Word trắng hoặc cuối tài liệu\n- Nâng cấp Clipboard Win32 API (tự xóa chuỗi Base64 sau khi chèn) và cô lập cửa sổ trình duyệt\n- Nâng cấp bộ cập nhật OTA v3.3.0 tự động sao lưu và cài kèm MathOfficeDocxTurbo.exe",
     "zipUrl":  "https://github.com/TRONGNGUYEN2022/MathOffice/releases/latest/download/MathOffice_Update.zip",
     "dotmUrl":  "",
