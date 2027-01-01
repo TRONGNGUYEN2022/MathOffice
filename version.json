@@ -1,7 +1,7 @@
 {
-    "version":  "6.1.0",
+    "version":  "6.6.0",
     "date":  "01/01/2027",
-    "notes":  "- Bổ sung đầy đủ công thức đạo hàm riêng (∂f/∂x, ∂f/∂y, ∂f/∂z, cấp 2, hỗn hợp) trong tab Giải tích\n- Nâng cấp động cơ C# RAM chuyển siêu tốc Equation ↔ MathType (mo_eq_mt_fast.ps1, không cần cài MathType)\n- Khắc phục triệt để phiên Cuốn chiếu (?roll=) và bổ sung máy chủ Localhost (mo_batch_server.ps1)\n- Tinh gọn nhóm Chuyển mã trên Ribbon Word chỉ còn 4 cụm: LaTeX ↔ Mã khác, Equation ↔ Mã khác, MathType ↔ Mã khác và Equation ↔ MathType",
+    "notes":  "- Viết lại hoàn toàn động cơ kết xuất MathVectorRenderer bằng Win32 GDI32 thuần (CreateEnhMetaFileW + ExtTextOutW + TA_BASELINE + lpDx chính xác 1/20 pt): xuất vector TrueType EMF thật 100%, không dùng PNG (hết vỡ nét 300%-400% và hết mất dấu trừ/dấu bằng khi xuất PDF), không dùng GDI+ EmfPlus (triệt tiêu hoàn toàn lỗi dồn chữ 0.5x của Word 365 ở màn hình 125%-150% DPI)\n- Vẽ hệ phương trình, ngoặc nhọn { }, ngoặc tròn ( ), dấu căn √, mũi tên vectơ → bằng đường cong Bezier tô đặc chuẩn thư pháp MathType 7 và căn lề trái chuẩn cho hệ phương trình\n- Đo độ nhô trái/phải của chữ nghiêng (f, j, d...) bằng GetCharABCWidthsFloatW gấp 10 lần độ phân giải giúp không bao giờ cắt chữ ở mép trái hay mép phải\n- Giữ đầy đủ bộ công thức đạo hàm riêng, Trình quản lý Ký hiệu tùy chỉnh (+ Thêm ký hiệu / Alt+N) không cần build lại, và chuẩn hóa 100% CRLF cho toàn bộ 7 tệp VBA",
     "zipUrl":  "https://github.com/TRONGNGUYEN2022/MathOffice/releases/latest/download/MathOffice_Update.zip",
     "dotmUrl":  "",
     "htmlUrl":  "",
